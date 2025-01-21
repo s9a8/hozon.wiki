@@ -1,0 +1,1 @@
+gets daily new posts from the "selected accounts"
